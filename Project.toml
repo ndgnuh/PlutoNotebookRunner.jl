@@ -1,0 +1,12 @@
+name = "PlutoNotebookRunner"
+uuid = "ba8f6ed8-0da5-41b3-8789-02009a1bdceb"
+version = "0.1.0"
+authors = ["Hung Nguyen Duc <ndgnuh@protonmail.com>"]
+
+[deps]
+Pluto = "c3e4b0f8-55cb-11ea-2926-15256bba5781"
+
+[compat]
+Pluto = "0.20.21"
+
+[apps.pluto-notebook]
