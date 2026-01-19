@@ -1,6 +1,6 @@
 name = "PlutoNotebookRunner"
 uuid = "ba8f6ed8-0da5-41b3-8789-02009a1bdceb"
-version = "0.1.0"
+version = "1.0.1"
 authors = ["Hung Nguyen Duc <ndgnuh@protonmail.com>"]
 
 [deps]

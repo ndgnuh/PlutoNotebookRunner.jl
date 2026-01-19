@@ -26,6 +26,8 @@ Pluto.run(; workspace_custom_startup_expr)
 
 ## Installation
 
+### Using Julia 1.12 app feature
+
 For installation, inside julia REPL:
 ```julia
 ]app add (this repository)
@@ -39,6 +41,15 @@ Pkg.activate("pluto", shared=true)
 Pkg.add("Pluto")
 Pkg.add("PlutoUI")
 Pkg.add("PlutoLinks")
+```
+
+### Using JuliaC
+
+If you are using JuliaC:
+```bash
+make install
+# OR
+PREFIX=$HOME/.local/bin make install
 ```
 
 ## Usage

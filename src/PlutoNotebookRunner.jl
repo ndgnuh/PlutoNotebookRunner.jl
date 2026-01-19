@@ -13,6 +13,7 @@ for (_, pkgspec) in Pkg.dependencies()
         @eval using $(Symbol(name))
     end
 end
+@info "Done!"
 """
 
 function run_pluto()::Cint
